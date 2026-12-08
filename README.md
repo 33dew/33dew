@@ -22,6 +22,13 @@ By day I work at **Synteco**. After hours I co-run **[kodify.pl](https://kodify.
 
 <br>
 
+### Open source
+
+- **[Mosaic](https://github.com/33dew/mosaic)** · Describe a Laravel model once and get a REST API with validation and policies, an OpenAPI 3.1 contract, a typed TS client with TanStack Query hooks and an admin panel. On Packagist and npm, with a [starter kit](https://github.com/33dew/mosaic-starter). `Laravel` `React` `OpenAPI` · [docs](https://33dew.github.io/mosaic/)
+- **[Tessera](https://github.com/33dew/tessera)** · Accessible React components for data-heavy apps: a virtualised DataGrid for 100k rows, DateRangePicker, TreeView, themes and densities as attributes. Headless or styled. `React` `TypeScript` `WAI-ARIA` · [docs](https://33dew.github.io/tessera/)
+- **[AioDeploy](https://github.com/33dew/aiodeploy)** · Self-hosted panel for deploying apps on your own VPS: Git, Docker or ZIP deploys, one-click databases, automatic domains and SSL, live logs. One-command install. `Hono` `SQLite` `Docker` `Caddy` · [docs](https://33dew.github.io/aiodeploy/)
+- **[MultiTenant](https://github.com/33dew/MR-MultiTenant)** · Multi-storefront e-commerce: several shops on their own domains share one Laravel API, catalogue, stock and customer accounts, with per-store themes and a block page editor. `Laravel` `React Router` `PostgreSQL` `Puck`
+
 ### Selected work
 
 - **[Covalio](https://mromanowski.eu)** · Workspace SaaS for software houses: tasks, real-time chat, time tracking, wiki, client portal and an encrypted vault. Multi-tenant. `Laravel` `React Router` `Reverb`
@@ -30,4 +37,4 @@ By day I work at **Synteco**. After hours I co-run **[kodify.pl](https://kodify.
 - **[NyxHost](https://mromanowski.eu)** · Discord bot hosting: every bot in its own Docker container, live console, file manager, payments. `Next.js` `Prisma` `Docker`
 - **Nyx plugins** · 50+ plugins and minigames for a Minecraft network, built on a shared core. `Java` `Paper API`
 
-Most of this lives in private repos. Case studies are on **[mromanowski.eu](https://mromanowski.eu)**, and I'm happy to walk through the code in an interview.
+These live in private repos. Case studies are on **[mromanowski.eu](https://mromanowski.eu)**, and I'm happy to walk through the code in an interview.
