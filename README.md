@@ -30,6 +30,7 @@ By day I work at **Synteco**. After hours I co-run **[kodify.pl](https://kodify.
 - **[Tessera](https://github.com/33dew/tessera)** · Accessible React components for data-heavy apps: a virtualised DataGrid for 100k rows, DateRangePicker, TreeView, themes and densities as attributes. Headless or styled. `React` `TypeScript` `WAI-ARIA` · [docs](https://33dew.github.io/tessera/)
 - **[AioDeploy](https://github.com/33dew/aiodeploy)** · Self-hosted panel for deploying apps on your own VPS: Git, Docker or ZIP deploys, one-click databases, automatic domains and SSL, live logs. One-command install. `Hono` `SQLite` `Docker` `Caddy` · [docs](https://33dew.github.io/aiodeploy/)
 - **[Nyx Mail](https://github.com/33dew/nyx-mail)** · Gmail-style webmail and PWA for the Stalwart mail server, with an admin panel for domains, mailboxes, aliases and a DNS checker. Push notifications on iPhone, multiple accounts, sender blocking. `Hono` `React` `JMAP` `Web Push`
+- **[Nyx Send](https://github.com/33dew/nyx-send)** · Self-hosted Resend alternative on Stalwart: a Resend-compatible REST API and SMTP relay for app email, templates, signed delivery webhooks, forwarding to Gmail and client accounts. `Hono` `React` `SMTP` `node:sqlite`
 - **[MultiTenant](https://github.com/33dew/MR-MultiTenant)** · Multi-storefront e-commerce: several shops on their own domains share one Laravel API, catalogue, stock and customer accounts, with per-store themes and a block page editor. `Laravel` `React Router` `PostgreSQL` `Puck`
 
 ### Selected work
